@@ -39,7 +39,7 @@ importers:
         version: 10.3.1(react@18.3.1)
       '@xstate/inspect':
         specifier: ^0.8.0
-        version: 0.8.0(ws@8.23.0)(xstate@4.38.3)
+        version: 0.8.0(ws@8.23.4)(xstate@4.38.3)
       '@xstate/react':
         specifier: ^3.2.1
         version: 3.2.2(@types/react@18.3.30)(react@18.3.1)(xstate@4.38.3)
@@ -4557,8 +4557,8 @@ packages:
   wrappy@1.0.2:
     resolution: {integrity: sha512-l4Sp/DRseor9wL6EvV2+TuQn63dMkPjZ/sp9XkghTEbV9KlPS1xUsZ3u7/IQO4wxtcFB4bgpQPRcR3QCvezPcQ==}
 
-  ws@8.23.0:
-    resolution: {integrity: sha512-wCkmX8QMOrKjgO8HW2WyDbTSGeqkocxgDzS9iR79rEAexty6/2qzilx3Ag8Tqf9ykop3irLKle0MtVn5qjVnoQ==}
+  ws@8.23.4:
+    resolution: {integrity: sha512-fCvBW950sCPQdxt9hnxMvBNfEuoVX+yoX47AfFV1lrNkH2UVa51ek9M44MbNYqJ8yL6akB3JNdzSYGjeDv3DMw==}
     engines: {node: '>=10.0.0'}
     peerDependencies:
       bufferutil: ^4.0.1
@@ -6153,10 +6153,10 @@ snapshots:
       convert-source-map: 2.0.0
       tinyrainbow: 3.1.0
 
-  '@xstate/inspect@0.8.0(ws@8.23.0)(xstate@4.38.3)':
+  '@xstate/inspect@0.8.0(ws@8.23.4)(xstate@4.38.3)':
     dependencies:
       fast-safe-stringify: 2.1.1
-      ws: 8.23.0
+      ws: 8.23.4
       xstate: 4.38.3
 
   '@xstate/react@3.2.2(@types/react@18.3.30)(react@18.3.1)(xstate@4.38.3)':
@@ -7459,7 +7459,7 @@ snapshots:
       whatwg-encoding: 3.1.1
       whatwg-mimetype: 4.0.0
       whatwg-url: 14.2.0
-      ws: 8.23.0
+      ws: 8.23.4
       xml-name-validator: 5.0.0
     transitivePeerDependencies:
       - bufferutil
@@ -9270,7 +9270,7 @@ snapshots:
 
   wrappy@1.0.2: {}
 
-  ws@8.23.0: {}
+  ws@8.23.4: {}
 
   xml-name-validator@5.0.0: {}
 
