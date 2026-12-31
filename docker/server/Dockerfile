@@ -34,7 +34,8 @@ RUN if [ "$PREBUILT" = "true" ]; then \
 # ===========================================================================================================
 # 1. UI builder stage
 # ===========================================================================================================
-FROM node:lts AS ui-builder
+# Pinned: corepack is not in Node 25 and later.
+FROM node:24 AS ui-builder
 
 ARG PREBUILT=false
 
