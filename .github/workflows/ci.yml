@@ -374,7 +374,8 @@ jobs:
   build-ui:
     # ui-next is the default UI: it is what docker/server/Dockerfile bundles
     # into the conductor:server image, so it is what CI builds and tests.
-    runs-on: ubuntu-latest
+    # Pinned: Playwright 1.60.0 cannot install browsers on Ubuntu 26.04.
+    runs-on: ubuntu-24.04
     defaults:
       run:
         working-directory: ui-next
